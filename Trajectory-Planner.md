@@ -15,7 +15,7 @@ It will always steer towards the first waypoint.
 For now the "path" is a list of hardcoded waypoints.
 
 # How to launch
-This will launch the trajectory_planner and the hardcoded path_planner, so the car will start moving.
+This will launch the trajectory_planner and the hardcoded path_planner, so the car will start moving.\
 `roslaunch trajectory_planner trajectory_planner.launch`
 
 
